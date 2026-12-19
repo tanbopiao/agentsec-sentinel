@@ -1,0 +1,19 @@
+{
+  "$schema": "https://registry.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.tanbopiao/agentsec-sentinel",
+  "title": "AgentSec Sentinel",
+  "description": "Universal agent security self-check: prompt injection, MCP config and skill directory scanning.",
+  "version": "0.1.0",
+  "packages": [
+    {
+      "registry_type": "pypi",
+      "identifier": "agentsec-sentinel",
+      "version": "0.1.0"
+    }
+  ],
+  "transport": {
+    "type": "stdio",
+    "command": "python",
+    "args": ["-m", "agentsec_sentinel"]
+  }
+}
