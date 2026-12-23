@@ -1,0 +1,13 @@
+# agentsec-sentinel
+
+> AgentSec Sentinel — One MCP server, every agent-security self-check. Defense-oriented: reports findings, exploits nothing.
+
+## 产品
+
+- agentsec-sentinel: 智能体安全万能体检 MCP：提示注入检测（10 攻击族）、MCP 配置审计、技能目录扫描，统一 scan_all 入口，完全离线零凭据纯标准库。
+
+## 文档
+
+- [README](README.md): 完整介绍与用法
+- [Agent 自装手册](docs/agent-setup.md): 环境确认 → 安装 → 验证 → MCP 接入 → 自检 → 常见问题
+- [证据包](docs/EVIDENCE.md): 声称即对账表与一键复现

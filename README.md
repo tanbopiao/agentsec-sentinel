@@ -49,6 +49,15 @@ agentsec-sentinel scan_all --path ./my-skill/ --text "$(cat untrusted.txt)"
 }
 ```
 
+## Agent 一键接入
+
+```bash
+pip install agentsec-sentinel
+```
+
+- 自装手册：[docs/agent-setup.md](docs/agent-setup.md)
+- 技能卡：[SKILL.md](SKILL.md)
+
 ## Design notes
 
 - **Offline by default.** All engines are pure-regex, pure-stdlib. No model downloads, no API tokens, no network calls.
